@@ -106,3 +106,19 @@ if (!CSS.supports("-webkit-touch-callout", "none")) {
 	}
 }
 </script>
+
+<script type="module">
+const feedLink = document.querySelector(".feedlink");
+
+// xkcd
+if (feedLink.href.startsWith("https://xkcd.com/")) {
+	document.querySelectorAll("img").forEach(img => {
+		img.addEventListener("load", () => {
+		// if img taller than magic number remove max-height
+			if (img.naturalHeight > 1500) {
+				img.style.maxHeight = "none";
+			}
+		});
+	});
+}
+</script>
