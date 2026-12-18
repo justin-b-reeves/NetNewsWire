@@ -79,7 +79,7 @@ const feedLink = document.querySelector(".feedlink");
 if (feedLink.href.startsWith("https://xkcd.com/")) {
 	
 	// https://mtlynch.io/notes/xkcd-2x-resolution/
-	document.querySelectorAll("img[src*='imgs.xkcd.com']").forEach(img => {
+	document.querySelectorAll("img[src*='imgs.xkcd.com']:not([src*='_2x']").forEach(img => {
 	  img.src = img.src.replace(/(?=\.\w+$)/, "_2x");
 	});
 }
