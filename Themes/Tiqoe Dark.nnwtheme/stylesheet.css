@@ -644,6 +644,19 @@ body:has(a.feedlink[href="https://blog.the-ebook-reader.com/"]) {
 	}
 }
 
+/* Manton.org */
+body:has(a.feedlink[href="https://www.manton.org/"]):has(img[align="left"].microblog_book) {
+	blockquote {
+			display: flow-root;
+	}
+
+	@media (max-width: 600px) {
+		img[align="left"].microblog_book {
+			float: none;
+		}
+	}
+}
+
 /* Blot.im */
 body:has(a.feedlink[href="https://ilovewasting.ink/"]) {
 	img[src*="blot.im"] {
